@@ -1,87 +1,149 @@
 :root {
-    --text: #ffffff;
     --point: #5B8DEF;
+    --sub: #EAF2FF;
+    --gray: #F5F5F5;
+    --panel: #F5F7FB;
+    --text-main: #000;
 }
 
 body {
-    padding: 0px;
-    margin: 0px;
-    background-color: var(--text);
+    margin: 0;
+    background-color: #fff;
+    font-family: 'Inter', 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+    color: var(--text-main);
 }
 
-.header {
-    display: flex;
-    justify-content: space-between;
-    padding: 25px 25px;
+.site-header {
+    position: relative;
+    z-index: 10;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    height: 98px;
+    padding: 0 60px 0 86px;
+    box-sizing: border-box;
+    background: #fff;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
 }
 
-.navigation_part {
-    display: flex;
-    gap: 123px;
+.site-header a {
+    color: var(--text-main);
+    text-decoration: none;
 }
 
-.login_part {
-    display: flex;
-    gap: 20px;
+.site-header__logo {
+    justify-self: start;
+    font-size: 40px;
+    font-weight: 500;
 }
 
-a,
-a:visited,
-a:active {
-    color: #000;
-}
-
-.logo {
-    font-size: 30px;
-    font-weight: 400;
-}
-
-.navigation_part{
+.site-header__nav {
     display: flex;
     align-items: center;
-    justify-content: center;
+    gap: 110px;
 }
 
-.navigation_part img {
-  width: 25px;
-  height: auto;
+.site-header__nav-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
+    font-weight: 500;
 }
 
-.navigation_part a {
-  display: flex;
-  align-items: center;
-  gap: 8px; 
-  text-decoration: none;
+.site-header__nav-item img {
+    width: 28px;
+    height: 28px;
 }
 
-.part1:hover a{
+.site-header__nav-item:hover,
+.site-header__nav-item.is-active {
     color: var(--point);
 }
 
-.part1:hover img{
+.site-header__nav-item:hover img,
+.site-header__nav-item.is-active img {
     filter: invert(52%) sepia(58%) saturate(2284%) hue-rotate(196deg) brightness(98%) contrast(94%);
 }
 
-.part2:hover a{
+.site-header__user {
+    justify-self: end;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 24px;
+}
+
+.site-header__user > a:hover {
     color: var(--point);
 }
 
-.part2:hover img{
-    filter: invert(52%) sepia(58%) saturate(2284%) hue-rotate(196deg) brightness(98%) contrast(94%);
+/* 로그인 후 프로필 메뉴 */
+.site-header__profile {
+    position: relative;
+    padding-bottom: 12px;
+    margin-bottom: -12px;
 }
 
-.part3:hover a{
+.site-header__profile-btn {
+    display: block;
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.site-header__profile-btn img {
+    display: block;
+    width: 36px;
+    height: 36px;
+}
+
+.site-header__menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    flex-direction: column;
+    gap: 14px;
+    width: 217px;
+    padding: 28px;
+    box-sizing: border-box;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    font-size: 20px;
+}
+
+.site-header__profile:hover .site-header__menu,
+.site-header__profile:focus-within .site-header__menu {
+    display: flex;
+}
+
+.site-header__menu-name {
+    margin: 0 0 6px;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.site-header__menu-name span {
+    display: block;
+    margin-top: 4px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #525252;
+}
+
+.site-header__menu button {
+    padding: 0;
+    border: none;
+    background: none;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.site-header__menu a:hover,
+.site-header__menu button:hover {
     color: var(--point);
-}
-
-.part3:hover img{
-    filter: invert(52%) sepia(58%) saturate(2284%) hue-rotate(196deg) brightness(98%) contrast(94%);
-}
-
-.login:hover {
-    color: var(--point);
-}
-
-.signup:hover{
-    color:var(--point);
 }
