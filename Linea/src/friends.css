@@ -1,0 +1,78 @@
+.friends {
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #c9dafb, #fff 60%);
+}
+
+.friends__body {
+    width: min(1180px, calc(100% - 80px));
+    margin: 0 auto;
+    padding-top: 76px;
+}
+
+.friends__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 28px;
+}
+
+.friends__top h1 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.friends__add {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 170px;
+    height: 37px;
+    border-radius: 10px;
+    background: var(--point);
+    font-size: 22px;
+    font-weight: 500;
+    color: #fff;
+    text-decoration: none;
+}
+
+.friends__add:hover {
+    background: #4a7de0;
+}
+
+.friends__list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 0 auto;
+    padding: 0;
+    width: min(1090px, 100%);
+    list-style: none;
+}
+
+.friends__item {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+    height: 73px;
+    padding: 0 27px;
+    box-sizing: border-box;
+    border-radius: 15px;
+    background: var(--panel);
+}
+
+.friends__item img {
+    width: 42px;
+    height: 44px;
+}
+
+.friends__name {
+    margin: 0 0 4px;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.friends__id {
+    margin: 0;
+    font-size: 20px;
+}
